@@ -1,6 +1,6 @@
 {
   "nome": "Tribo DB (DbGate)",
-  "versao": "1.0.2",
+  "versao": "1.0.3",
   "categoria": "Desenvolvimento",
   "descricao": "Alternativa web ao DBeaver baseada em DbGate (PostgreSQL, MySQL, MariaDB, SQLite, MongoDB, Redis) na porta reservada 17966.",
   "licenca": "MIT",
